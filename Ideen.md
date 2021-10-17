@@ -8,4 +8,5 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Größerer Dungeon
 - Mehr/Weniger Gegner
 - Mehr/Weniger Fallen
-- …
+- Gegner HP
+- Schadenmodifier
