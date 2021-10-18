@@ -26,3 +26,10 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Schattenresistenz
 
 ## Schadens und Stat Verwertung
+- Schaden (Basisstärke * (1 + Prozentstats) + Bonus)
+- Hp (pro Stufe + 80 Hp)
+- Stärke (pro Stufe 5)
+- Abillity (pro Stufe 5)
+- Movementspeed (pro Stufe 0.05 speed)
+- Charsima (pro Stufe 5)
+- Jede Klasse Startet mit gewissen werten, abhängig von der Klasse bei 2 bekommt man jeweils die Hälfte ansonsten volle Stats)
