@@ -10,3 +10,19 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Mehr/Weniger Fallen
 - Gegner HP
 - Schadenmodifier
+
+## Stats die für den Charakter verwendet werden
+- HP
+- Stärke
+- Magie
+- Mana
+- Ausdauer
+- Movementspeed
+- Charisma
+- Giftresistenz
+- Donnerresistenz
+- Frostresistenz
+- Feuerresistenz
+- Schattenresistenz
+
+## Schadens und Stat Verwertung
