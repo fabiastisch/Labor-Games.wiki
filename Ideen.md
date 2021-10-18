@@ -11,6 +11,16 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Gegner HP
 - Schadenmodifier
 
+## Quest Traps mit Loot oder Secret Room
+
+- Temporäre Buffs (Exp multi, hp gen, dmg multi, etc.)
+- Static Buffs (Cash, Exp)
+- Town NPC / Klassen freischalten
+### Items
+- Item / Item-Shards (x Shard geben (random) Item)
+- Item Verbesserungen
+
+# Charakter
 ## Stats die für den Charakter verwendet werden
 - HP
 - Stärke
