@@ -35,3 +35,14 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Jede Klasse Startet mit gewissen werten, abhängig von der Klasse bei 2 bekommt man jeweils die Hälfte ansonsten volle Stats)
 - Fähigkeiten haben jeweils Scaling mit allen Stats (Zauber 1.0 mit Abillity oder Stärke, 0.02 Charisma, 0.02 Movementspeed)
 - Charisma sorgt neben bei dafür, dass man im Shop billiger Items bekommt. (Vielleicht auch etwas Debuff Resistenz)  
+
+## Debuff Ideen
+- Überrumpelt, Gegner ist Langsamer und greift langsamer an
+- Charmed, Man greift Verbündete an
+- Stunned, man kann sich nicht bewegen und nicht angreifen
+- Geschwächt, man macht weniger Schaden
+- Angeschlagen, man bekommt mehr Schaden
+- Geslowed, man bewegt sich langsamer
+- Vergifted, schaden über Zeit
+- Frierend, wie Geslowed blos auch mit der Angriffsgeschwindikeit
+- Entwaffnet, man kann nicht Angreifen
