@@ -46,3 +46,5 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Vergifted, schaden über Zeit
 - Frierend, wie Geslowed blos auch mit der Angriffsgeschwindikeit
 - Entwaffnet, man kann nicht Angreifen
+- Exposed, die Critrate gegen dich ist Erhöht
+- Verdammt, Kritischer Schaden ist um 50% erhöht gegen Dich
