@@ -15,8 +15,8 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - HP
 - Stärke
 - Magie
-- Mana
-- Ausdauer
+- Mana (nicht sicher)
+- Ausdauer (nicht sicher)
 - Movementspeed
 - Charisma
 - Giftresistenz
