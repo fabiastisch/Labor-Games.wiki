@@ -31,7 +31,7 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Charakter Bild ? 
 - Das Level System für die Passives (Radar Chart 1)
 - Das Resistenzen Radar Chart 
-//Mit den 5 Schadens Typen, 100 ist Max Wert 
+---Mit den 5 Schadens Typen, 100 ist Max Wert 
 //Wenn man einen Wert auf 100 hat und diesen nicht Einlockt, dann geht dieser beim Leveln von anderen Resistenzen zurück
 //Immer der Höchste wert geht zurück, wenn die Maximale Punktzahl von 100 Erreicht wurde
 //Falls kein Wert zurück gehen kann und 100 Punkte erreicht sind, können keine Weiteren Resistenzpunkten erzeugt werden
