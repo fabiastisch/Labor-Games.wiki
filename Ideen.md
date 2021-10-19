@@ -30,11 +30,11 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - 1 CharakterName
 - Charakter Bild ? 
 - Das Level System für die Passives (Radar Chart 1)
-- Das Resistenzen Radar Chart 
---Mit den 5 Schadens Typen, 100 ist Max Wert 
---Wenn man einen Wert auf 100 hat und diesen nicht Einlockt, dann geht dieser beim Leveln von anderen Resistenzen zurück
---Immer der Höchste wert geht zurück, wenn die Maximale Punktzahl von 100 Erreicht wurde
---Falls kein Wert zurück gehen kann und 100 Punkte erreicht sind, können keine Weiteren Resistenzpunkten erzeugt werden
+- Das Resistenzen Radar Chart
+  - Mit den 5 Schadens Typen, 100 ist Max Wert 
+  - Wenn man einen Wert auf 100 hat und diesen nicht Einlockt, dann geht dieser beim Leveln von anderen Resistenzen zurück
+  - Immer der Höchste wert geht zurück, wenn die Maximale Punktzahl von 100 Erreicht wurde
+  - Falls kein Wert zurück gehen kann und 100 Punkte erreicht sind, können keine Weiteren Resistenzpunkten erzeugt werden
 - Genaue Stats wie Leben, Stärke .... also nicht wie beim LevelChart der Passiven
 
 ## Stats die für den Charakter verwendet werden
@@ -45,11 +45,12 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Ausdauer (nicht sicher)
 - Movementspeed
 - Charisma
-- Giftresistenz
-- Donnerresistenz
-- Frostresistenz
-- Feuerresistenz
-- Schattenresistenz
+- Resistenzen
+  - Giftresistenz
+  - Blitz resistenz
+  - Frostresistenz
+  - Feuerresistenz
+  - Schattenresistenz
 
 ## Schadens und Stat Verwertung
 - Schaden (Basisstärke * (1 + Prozentstats) + Bonus)
@@ -58,7 +59,7 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Abillity (5/ Stufe)
 - Movementspeed (.05/ Stufe)
 - Charsima (5/ Stufe)
-- Jede Klasse Startet mit gewissen werten, abhängig von der Klasse bei 2 bekommt man jeweils die Hälfte ansonsten volle Stats)
+- Jede Klasse Startet mit gewissen Werten, abhängig von der Klasse bei 2 bekommt man jeweils die Hälfte ansonsten volle Stats)
 - Fähigkeiten haben jeweils Scaling mit allen Stats (Zauber 1.0 mit Abillity oder Stärke, 0.02 Charisma, 0.02 Movementspeed)
 - Charisma sorgt neben bei dafür, dass man im Shop billiger Items bekommt. (Vielleicht auch etwas Debuff Resistenz)  
 
