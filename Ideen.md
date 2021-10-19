@@ -21,6 +21,22 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Item Verbesserungen
 
 # Charakter
+## Charaktersheet
+- Die 8 Passives
+- 4 ActiveSlots
+- 4 PassiveSlots
+- 3 HiddenPassiveSlots
+- 2 HiddenActiveSlots
+- 1 CharakterName
+- Charakter Bild ? 
+- Das Level System für die Passives (Radar Chart 1)
+- Das Resistenzen Radar Chart 
+-- Mit den 5 Schadens Typen, 100 ist Max Wert. 
+-- Wenn man einen Wert auf 100 hat und diesen nicht Einlockt, dann geht dieser beim Leveln von anderen Resistenzen zurück
+-- Immer der Höchste wert geht zurück, wenn die Maximale Punktzahl von 100 Erreicht wurde
+-- Falls kein Wert zurück gehen kann und 100 Punkte erreicht sind, können keine Weiteren Resistenzpunkten erzeugt werden
+- Genaue Stats wie Leben, Stärke .... also nicht wie beim LevelChart der Passiven
+
 ## Stats die für den Charakter verwendet werden
 - HP
 - Stärke
