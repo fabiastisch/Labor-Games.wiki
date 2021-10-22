@@ -45,12 +45,17 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Ausdauer (nicht sicher)
 - Movementspeed
 - Charisma
+
+## Schadensreduktionen
+- Total Damage Reduction
+- Armor
+- Magic Resist
 - Resistenzen
   - Giftresistenz
   - Blitz resistenz
   - Frostresistenz
   - Feuerresistenz
-  - Schattenresistenz
+  - Schattenresistenz  
 
 ## Schadens und Stat Verwertung
 - Schaden (Basisstärke * (1 + Prozentstats) + Bonus)
