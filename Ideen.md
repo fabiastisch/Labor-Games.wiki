@@ -1,4 +1,11 @@
 # Dungeon
+
+## Dungeon Generierung
+je nach Resistenzen, andere Gegener, andere Fallen, andere Dungeonfarben
+
+## Bossräume
+- Unterschiedliche räume, rund, eckig, länglich gezogen 
+
 ## Würfel
 Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Würfel ändert Schwierigkeit
