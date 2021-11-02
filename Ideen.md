@@ -90,7 +90,7 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 
 ## Waffen und Ausrüstungen
 - Waffen beeinflussen Skills
-- Waffen austauschbar
+- Waffen & Ausrüstung austauschbar
 - Schaden- und Resistent typen
   - Physischen 
   - Magischen 
