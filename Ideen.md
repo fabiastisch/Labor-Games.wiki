@@ -99,11 +99,11 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
   - Feuer
   - Schatten
 - Seltenheitsgrad für Waffen & Ausrüstungen
-  - Gewöhnlich (Basestats * 1)
-  - Gut (Basestats * 1.25)
+  - Schlecht (Basestats * 0.5)
+  - Gewöhnlich(Basestats * 1)
   - Außergewöhnlich (Basestats * 1.5)
-  - Mystisch (Basestats * 1.75)
-  - Legendär (Basestats * 2)
+  - Mystisch (Basestats * 2)
+  - Legendär (Basestats * 2.5)
 
 ## Waffen & Ausrüstungseffekte
 Effekte welche von dem Seltenheitsgrad sowie dem Elementtyp des Gegenstandes abhängt.
