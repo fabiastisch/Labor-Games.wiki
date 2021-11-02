@@ -83,7 +83,27 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Angeschlagen, man bekommt mehr Schaden
 - Geslowed, man bewegt sich langsamer
 - Vergifted, schaden über Zeit
-- Frierend, wie Geslowed blos auch mit der Angriffsgeschwindikeit
+- Frierend, wie Geslowed blos auch mit der Angriffsgeschwindigkeit
 - Entwaffnet, man kann nicht Angreifen
 - Exposed, die Critrate gegen dich ist Erhöht
 - Verdammt, Kritischer Schaden ist um 50% erhöht gegen Dich
+
+# Waffen und Ausrüstungen
+- Waffen beeinflussen Skills
+- Waffen austauschbar
+- Schaden- und Resistent typen
+  - Physischen 
+  - Magischen 
+  - Blitz
+  - Frost
+  - Feuer
+  - Schatten
+- Seltenheitsgrad für Waffen & Ausrüstungen
+  - Gewöhnlich (Basestats * 1)
+  - Gut (Basestats * 1.25)
+  - Außergewöhnlich (Basestats * 1.5)
+  - Mystisch (Basestats * 1.75)
+  - Legendär (Basestats * 2)
+
+## Waffen & Ausrüstungseffekte
+Effekte welche von dem Seltenheitsgrad sowie dem Elementtyp des Gegenstandes abhängt.
