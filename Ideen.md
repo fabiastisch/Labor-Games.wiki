@@ -88,7 +88,7 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Exposed, die Critrate gegen dich ist Erhöht
 - Verdammt, Kritischer Schaden ist um 50% erhöht gegen Dich
 
-# Waffen und Ausrüstungen
+## Waffen und Ausrüstungen
 - Waffen beeinflussen Skills
 - Waffen austauschbar
 - Schaden- und Resistent typen
