@@ -25,7 +25,7 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 
 ## Im Dungeon
 
-### Quest Traps mit Loot oder Secret Room
+### Puzzles (Quest Traps mit Loot) oder Secret Room
 
 - Temporäre Buffs (Exp multi, hp gen, dmg multi, etc.)
 - Static Buffs (Cash, Exp)
