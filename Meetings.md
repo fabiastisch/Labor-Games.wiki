@@ -21,3 +21,9 @@ Kampfsystem:
 
 Skillsystem:
 - Prototyp erstellen später die UI
+
+# Meeting 3 - 11.11
+
+----  Keine Anmerkungen ----
+
+
