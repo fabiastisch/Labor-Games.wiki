@@ -31,6 +31,10 @@ Spieler würfelt ein Würfel beim Betreten eines Dungeons (oder Ebene)
 - Static Buffs (Cash, Exp)
 - Town NPC / Klassen freischalten
 
+### Waffen-Schmiede 
+
+Mit in Dungeon Gold kann die Waffe verbessert werden. oder umgerollt werden.
+
 ### Bossräume
 
 - Unterschiedliche räume, rund, eckig, länglich gezogen
