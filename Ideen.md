@@ -1,6 +1,8 @@
 ### Items
 - Item / Item-Shards (x Shard geben (random) Item)
 - Item Verbesserungen
+- Schlechte Waffen -> wenn du sie bis zu einem Späteren punkt bringst wird die aufgestuft zu ner legendären
+fand ich cool die IDee
 
 # Charakter
 ## Charaktersheet
