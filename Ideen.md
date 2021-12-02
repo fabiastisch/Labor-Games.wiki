@@ -84,3 +84,7 @@ fand ich cool die IDee
 
 ## Waffen & Ausrüstungseffekte
 Effekte welche von dem Seltenheitsgrad sowie dem Elementtyp des Gegenstandes abhängt.
+
+## Dungeon Typ
+  - Schatten (Felder aus denen Schatten Monster kommen, kann man Attackieren, spawnen aber nach Gewisser Zeit wieder)
+
