@@ -40,6 +40,19 @@ Mit in Dungeon Gold kann die Waffe verbessert werden. oder umgerollt werden.
 - Unterschiedliche räume, rund, eckig, länglich gezogen
 
 ## Enemies
+
+### Gegner Arten
+
+1. Supporter welche andere Gegner buffen
+2. Fernkämpfer (Bogen, Armbrust)
+3. Magier (Singletarget, AOE)
+4. Schwertkämpfer (Tank, Schaden)
+5. Assassinen
+6. Looter - geringe Wahrscheinlichkeit zu Erscheinen. Lässt loot fallen wenn dieser besiegt wird (rennt vom Spieler weg)
+
+### Gegner Elemente
+
+Je nach element des Dungeons ändern sich Resistenzen sowie den elementaren Fähigkeiten der Gegner. (Schere-Stein-Papier-Prinzip?).
 ### Verschiedene Ränge von Gegner
 
 Je nach Gegnertyp sind die Gegner stärker und haben mehr tricks Auflager. Auch Fähigkeiten können sich auf diese Typen beziehen z. B. eine Fähigkeit macht mehr schaden umso höher der Rang des Gegners 
