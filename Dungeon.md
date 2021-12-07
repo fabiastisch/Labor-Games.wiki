@@ -40,3 +40,13 @@ Mit in Dungeon Gold kann die Waffe verbessert werden. oder umgerollt werden.
 - Unterschiedliche räume, rund, eckig, länglich gezogen
 
 ## Enemies
+### Verschiedene Ränge von Gegner
+
+Je nach Gegnertyp sind die Gegner stärker und haben mehr tricks Auflager. Auch Fähigkeiten können sich auf diese Typen beziehen z. B. eine Fähigkeit macht mehr schaden umso höher der Rang des Gegners 
+
+* Legendäre
+* Elite
+* Außergewöhnliche
+* Ungewöhnlich
+* Schwache
+
