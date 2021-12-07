@@ -55,7 +55,7 @@ Mit in Dungeon Gold kann die Waffe verbessert werden. oder umgerollt werden.
 Je nach element des Dungeons ändern sich Resistenzen sowie den elementaren Fähigkeiten der Gegner. (Schere-Stein-Papier-Prinzip?).
 ### Verschiedene Ränge von Gegner
 
-Je nach Gegnertyp sind die Gegner stärker und haben mehr tricks Auflager. Auch Fähigkeiten können sich auf diese Typen beziehen z. B. eine Fähigkeit macht mehr schaden umso höher der Rang des Gegners 
+Je nach Gegnertyp sind die Gegner stärker und haben mehr tricks Auflager. Auch Fähigkeiten können sich auf diese Typen beziehen z. B. eine Fähigkeit macht mehr schaden umso höher der Rang des Gegners ist.
 
 * Legendäre
 * Elite
