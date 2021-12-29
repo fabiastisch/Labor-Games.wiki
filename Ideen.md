@@ -88,3 +88,7 @@ Effekte welche von dem Seltenheitsgrad sowie dem Elementtyp des Gegenstandes abh
 ## Dungeon Typ
   - Schatten (Felder aus denen Schatten Monster kommen, kann man Attackieren, spawnen aber nach Gewisser Zeit wieder)
 
+## Easter Egg
+  - Wenn man Fledermaus in Dumm Knockbacked dann fangen die Dummys an zu drehen (War ein Bug kann man aber für vllt iwie nutzen)
+
+
